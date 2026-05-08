@@ -1,0 +1,121 @@
+======================================================================
+贷款预测数据集探索报告
+======================================================================
+
+【1】数据集基本信息
+--------------------------------------------------
+训练集样本数: 614, 特征数: 13
+测试集样本数: 367, 特征数: 12
+
+【2】训练集列名
+--------------------------------------------------
+Loan_ID, Gender, Married, Dependents, Education, Self_Employed, ApplicantIncome, CoapplicantIncome, LoanAmount, Loan_Amount_Term, Credit_History, Property_Area, Loan_Status
+
+【3】测试集列名
+--------------------------------------------------
+Loan_ID, Gender, Married, Dependents, Education, Self_Employed, ApplicantIncome, CoapplicantIncome, LoanAmount, Loan_Amount_Term, Credit_History, Property_Area
+
+【4】训练集数据类型
+--------------------------------------------------
+Loan_ID               object
+Gender                object
+Married               object
+Dependents            object
+Education             object
+Self_Employed         object
+ApplicantIncome        int64
+CoapplicantIncome    float64
+LoanAmount           float64
+Loan_Amount_Term     float64
+Credit_History       float64
+Property_Area         object
+Loan_Status           object
+dtype: object
+
+【5】训练集描述性统计
+--------------------------------------------------
+       ApplicantIncome  CoapplicantIncome  LoanAmount  Loan_Amount_Term  Credit_History
+count       614.000000         614.000000  592.000000         600.00000      564.000000
+mean       5403.459283        1621.245798  146.412162         342.00000        0.842199
+std        6109.041673        2926.248369   85.587325          65.12041        0.364878
+min         150.000000           0.000000    9.000000          12.00000        0.000000
+25%        2877.500000           0.000000  100.000000         360.00000        1.000000
+50%        3812.500000        1188.500000  128.000000         360.00000        1.000000
+75%        5795.000000        2297.250000  168.000000         360.00000        1.000000
+max       81000.000000       41667.000000  700.000000         480.00000        1.000000
+
+【6】目标变量 LoanAmount 分布
+--------------------------------------------------
+训练集 - 均值: 146.41, 标准差: 85.59
+训练集 - 最小值: 9.00, 最大值: 700.00
+训练集 - 中位数: 128.00
+测试集 - 均值: 136.13, 标准差: 61.37
+测试集 - 最小值: 28.00, 最大值: 550.00
+测试集 - 中位数: 125.00
+
+【7】缺失值统计
+--------------------------------------------------
+训练集缺失值:
+Gender              13
+Married              3
+Dependents          15
+Self_Employed       32
+LoanAmount          22
+Loan_Amount_Term    14
+Credit_History      50
+dtype: int64
+
+测试集缺失值:
+Gender              11
+Dependents          10
+Self_Employed       23
+LoanAmount           5
+Loan_Amount_Term     6
+Credit_History      29
+dtype: int64
+
+【8】分类变量分布
+--------------------------------------------------
+
+Gender:
+Gender
+Male      489
+Female    112
+Name: count, dtype: int64
+
+Married:
+Married
+Yes    398
+No     213
+Name: count, dtype: int64
+
+Dependents:
+Dependents
+0     345
+1     102
+2     101
+3+     51
+Name: count, dtype: int64
+
+Education:
+Education
+Graduate        480
+Not Graduate    134
+Name: count, dtype: int64
+
+Self_Employed:
+Self_Employed
+No     500
+Yes     82
+Name: count, dtype: int64
+
+Property_Area:
+Property_Area
+Semiurban    233
+Urban        202
+Rural        179
+Name: count, dtype: int64
+
+======================================================================
+数据探索完成！
+======================================================================
